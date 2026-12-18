@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'pages/products_page.dart';
+import 'views/product_list.dart';
+import 'views/widget_demo_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -31,23 +32,24 @@ class _MyAppState extends State<MyApp> {
     return MaterialApp(
       title: 'Flutter APP',
       debugShowCheckedModeBanner: false,
-      // Tema chiaro
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: seed),
-      ),
-      // Tema scuro
+      theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: seed)),
       darkTheme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
           seedColor: seed,
           brightness: Brightness.dark,
         ),
       ),
-      // Quale dei due temi usare (light, dark o system)
       themeMode: _themeMode,
-      home: ProductsPage(
-        isDark: _themeMode == ThemeMode.dark,
-        onToggleTheme: _toggleTheme,
-      ),
+      //* rotta iniziale (sostituisce "home:", i due non vanno usati insieme)
+      initialRoute: ProductList.routeName,
+      //* mappa delle rotte: nome -> schermata
+      routes: {
+        ProductList.routeName: (context) => ProductList(
+              isDark: _themeMode == ThemeMode.dark,
+              onToggleTheme: _toggleTheme,
+            ),
+        WidgetDemoPage.routeName: (context) => const WidgetDemoPage(),
+      },
     );
   }
 }

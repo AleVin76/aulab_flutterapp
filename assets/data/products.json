@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Laptop",
+    "price": 999.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/laptop/400"
+  },
+  {
+    "name": "Smartphone",
+    "price": 599.49,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/smartphone/400"
+  },
+  {
+    "name": "Tablet",
+    "price": 399.99,
+    "inStore": false,
+    "urlImg": "https://picsum.photos/seed/tablet/400"
+  },
+  {
+    "name": "Smartwatch",
+    "price": 199.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/smartwatch/400"
+  },
+  {
+    "name": "Monitor",
+    "price": 299.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/monitor/400"
+  },
+  {
+    "name": "Tastiera",
+    "price": 49.99,
+    "inStore": false,
+    "urlImg": "https://picsum.photos/seed/tastiera/400"
+  },
+  {
+    "name": "Mouse",
+    "price": 29.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/mouse/400"
+  },
+  {
+    "name": "Stampante",
+    "price": 199.49,
+    "inStore": false,
+    "urlImg": "https://picsum.photos/seed/stampante/400"
+  },
+  {
+    "name": "Router WiFi",
+    "price": 89.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/router-wifi/400"
+  },
+  {
+    "name": "Hard Disk",
+    "price": 129.99,
+    "inStore": true,
+    "urlImg": "https://picsum.photos/seed/hard-disk/400"
+  }
+]

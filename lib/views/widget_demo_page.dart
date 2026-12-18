@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 class WidgetDemoPage extends StatelessWidget {
+  static const routeName = '/widgets';
+
   const WidgetDemoPage({super.key});
 
   @override
